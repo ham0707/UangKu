@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.uangku.app",
+  "appName": "UangKu",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
